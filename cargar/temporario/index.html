@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="es-AR" data-preview-root="../../" data-preview-page="cargar">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Cargar propiedad (ejemplo) · Panel · Propiedades Puerto del Águila</title>
+    <meta name="theme-color" content="#0F7DC1">
+    <link rel="icon" href="../../favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="../../assets/brand/logos/apple-touch-icon.png?v=1796738147">
+    <link rel="preload" href="../../assets/fonts/outfit-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../../assets/css/tokens.css?v=1796738147">
+    <link rel="stylesheet" href="../../assets/css/app.css?v=1796738848">
+    <link rel="stylesheet" href="../../assets/css/panel.css?v=1796738848">
+    <script src="../../assets/js/app.js?v=1796738147" defer></script>
+    <script src="../../assets/vendor/alpinejs-csp-3.14.9.min.js?v=1796738147" defer></script>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="stylesheet" href="../../assets/demo/demo.css">
+    <script src="../../assets/demo/catalog.js" defer></script>
+    <script src="../../assets/demo/demo.js" defer></script>
+</head>
+<body class="panel ">
+    <div class="preview-bar" role="note"><div class="container preview-bar__inner"><span><strong>Vista previa de desarrollo</strong> · no es el sitio oficial · lo que cargues queda solo en este navegador</span><nav class="preview-bar__links" aria-label="Vista previa"><a href="../../cargar/venta/">Cargar propiedad</a><a href="../../admin/">Panel admin</a></nav></div></div>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="panel-header">
+        <div class="container panel-header__inner">
+            <a class="brand" href="../../" aria-label="Ir al sitio de Propiedades Puerto del Águila">
+                <img class="brand__logo" src="../../assets/brand/logos/pda-logo-color-96.webp?v=1796738147" width="102" height="96" alt="Puerto del Águila">
+                <span class="brand__divider" aria-hidden="true"></span>
+                <span class="brand__product">Mi panel</span>
+            </a>
+            <nav class="panel-nav" aria-label="Panel">
+                <a href="../../cargar/venta/" aria-current="page">Mis propiedades</a>
+                <a href="../../panel/perfil">Perfil</a>
+            </nav>
+            <div class="panel-user">
+                <span class="panel-user__avatar" aria-hidden="true">A</span>
+                <span class="panel-user__name">Anunciante de ejemplo</span>
+            </div>
+        </div>
+    </header>
+    <main id="contenido" tabindex="-1">
+        <div class="container panel-page">
+
+        <p class="notice notice--demo" role="note"><svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#info"></use></svg>        <span>Vista de ejemplo con un <strong>borrador ficticio</strong> (solo local con <code>demo_ui</code>). Los botones no guardan.
+            Ver caso:
+                        <a href="../../cargar/venta/">venta</a>
+                        <a href="../../cargar/lote/">lote</a>
+                        <a href="../../cargar/temporario/" aria-current="page">temporario</a>
+                        <a href="../../cargar/anual/">anual</a>
+                    </span>
+    </p>
+    
+    <header class="panel-page__header">
+        <a class="link-back" href="../../cargar/venta/"><svg class="icon icon--flip" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#arrow-right"></use></svg> Mis propiedades</a>
+        <h1 class="panel-page__title">Cargar publicación</h1>
+        <p class="panel-page__lead">Casa, lote o alquiler: completá los datos y enviala a revisión. La administración del barrio la revisa antes de publicarla.</p>
+        <p class="status-pill status-pill--draft">Borrador</p>
+    </header>
+
+    <div class="form-layout">
+        <!-- Pasos: chips deslizables en mobile, índice lateral fijo en escritorio -->
+        <nav class="steps" aria-label="Secciones del formulario">
+            <ol class="steps__list">
+                                <li>
+                    <a class="steps__link is-done" href="#s-tipo">
+                        <span class="steps__num" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#check"></use></svg></span>
+                        <span>Operación y tipo</span>
+                        <span class="visually-hidden">(completo)</span>                    </a>
+                </li>
+                                <li>
+                    <a class="steps__link is-done" href="#s-precio">
+                        <span class="steps__num" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#check"></use></svg></span>
+                        <span>Precio y ubicación</span>
+                        <span class="visually-hidden">(completo)</span>                    </a>
+                </li>
+                                <li>
+                    <a class="steps__link is-done" href="#s-superficies">
+                        <span class="steps__num" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#check"></use></svg></span>
+                        <span>Superficies</span>
+                        <span class="visually-hidden">(completo)</span>                    </a>
+                </li>
+                                <li data-solo-op="alquiler">
+                    <a class="steps__link is-done" href="#s-alquiler">
+                        <span class="steps__num" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#check"></use></svg></span>
+                        <span>Alquiler</span>
+                        <span class="visually-hidden">(completo)</span>                    </a>
+                </li>
+                                <li>
+                    <a class="steps__link is-done" href="#s-caracteristicas">
+                        <span class="steps__num" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#check"></use></svg></span>
+                        <span>Características</span>
+                        <span class="visually-hidden">(completo)</span>                    </a>
+                </li>
+                                <li>
+                    <a class="steps__link is-done" href="#s-descripcion">
+                        <span class="steps__num" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#check"></use></svg></span>
+                        <span>Descripción</span>
+                        <span class="visually-hidden">(completo)</span>                    </a>
+                </li>
+                                <li>
+                    <a class="steps__link" href="#s-fotos">
+                        <span class="steps__num" aria-hidden="true"></span>
+                        <span>Fotos <small>(4/15)</small></span>
+                                            </a>
+                </li>
+                                <li>
+                    <a class="steps__link is-done" href="#s-contacto">
+                        <span class="steps__num" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#check"></use></svg></span>
+                        <span>Contacto</span>
+                        <span class="visually-hidden">(completo)</span>                    </a>
+                </li>
+                            </ol>
+        </nav>
+
+        <form class="property-form" action="../../panel/propiedades" method="post" enctype="multipart/form-data" novalidate>
+            <input type="hidden" name="_csrf" value="fdbe7b8dcd2fd5d092544fe1f2c28b9350ad557a13824da74891ff5b6d873a12">
+            <!-- Operación y tipo -->
+            <section id="s-tipo" class="form-card" aria-labelledby="h-tipo">
+                <h2 id="h-tipo" class="form-card__title"><span class="form-card__num" aria-hidden="true"></span> Operación y tipo</h2>
+                <fieldset class="field">
+                    <legend class="field__label">¿Qué querés hacer?</legend>
+                    <div class="choice-grid choice-grid--2">
+                        <label class="choice">
+                            <input type="radio" name="operacion" value="venta">
+                            <span class="choice__box"><svg class="icon icon--lg" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#home"></use></svg>Vender</span>
+                        </label>
+                        <label class="choice">
+                            <input type="radio" name="operacion" value="alquiler" checked>
+                            <span class="choice__box"><svg class="icon icon--lg" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#calendar"></use></svg>Alquilar</span>
+                        </label>
+                    </div>
+                </fieldset>
+                <fieldset class="field" data-solo-op="alquiler">
+                    <legend class="field__label">Tipo de alquiler</legend>
+                    <div class="segmented segmented--wide">
+                                                <label><input type="radio" name="modalidad_alquiler" value="temporario" checked><span>Temporario</span></label>
+                                                <label><input type="radio" name="modalidad_alquiler" value="anual"><span>Anual</span></label>
+                                            </div>
+                    <p class="field__help">Temporario: por noche, semana o quincena (temporada, fines de semana). Anual: contrato para vivir, precio mensual.</p>
+                </fieldset>
+                <fieldset class="field">
+                    <legend class="field__label">¿Qué vas a publicar?</legend>
+                    <div class="choice-grid">
+                                                <label class="choice">
+                            <input type="radio" name="tipo" value="casa" checked>
+                            <span class="choice__box"><svg class="icon icon--lg" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#home"></use></svg>Casa</span>
+                        </label>
+                                                <label class="choice" data-solo-op="venta">
+                            <input type="radio" name="tipo" value="lote">
+                            <span class="choice__box"><svg class="icon icon--lg" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#lot"></use></svg>Lote</span>
+                        </label>
+                                                <label class="choice">
+                            <input type="radio" name="tipo" value="duplex">
+                            <span class="choice__box"><svg class="icon icon--lg" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#home"></use></svg>Dúplex</span>
+                        </label>
+                                                <label class="choice">
+                            <input type="radio" name="tipo" value="departamento">
+                            <span class="choice__box"><svg class="icon icon--lg" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#area"></use></svg>Departamento</span>
+                        </label>
+                                                <label class="choice">
+                            <input type="radio" name="tipo" value="cabana">
+                            <span class="choice__box"><svg class="icon icon--lg" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#home"></use></svg>Cabaña</span>
+                        </label>
+                                                <label class="choice">
+                            <input type="radio" name="tipo" value="otro">
+                            <span class="choice__box"><svg class="icon icon--lg" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#area"></use></svg>Otro</span>
+                        </label>
+                                            </div>
+                    <p class="field__help" data-solo-op="alquiler">Los lotes solo se publican en venta.</p>
+                </fieldset>
+                <div class="field">
+                    <label class="field__label" for="f-titulo">Título del aviso</label>
+                    <input class="field__control" id="f-titulo" name="titulo" type="text" maxlength="120" required value="Casa para la temporada, a metros del muelle" aria-describedby="f-titulo-help">
+                    <p class="field__help" id="f-titulo-help">Corto y concreto. Ej.: “Casa con vista al lago y pileta” o “Lote de 1.000 m² en esquina”. <span class="field__count">43/120</span></p>
+                </div>
+            </section>
+
+            <!-- Precio y ubicación -->
+            <section id="s-precio" class="form-card" aria-labelledby="h-precio">
+                <h2 id="h-precio" class="form-card__title"><span class="form-card__num" aria-hidden="true"></span> Precio y ubicación</h2>
+                <div class="field">
+                    <label class="field__label" for="f-precio">Precio</label>
+                    <div class="input-group">
+                        <fieldset class="segmented" aria-label="Moneda del precio">
+                            <label><input type="radio" name="moneda" value="USD" checked><span>USD</span></label>
+                            <label><input type="radio" name="moneda" value="ARS"><span>$</span></label>
+                        </fieldset>
+                        <input class="field__control" id="f-precio" name="precio" type="text" inputmode="numeric" value="180">
+                    </div>
+                    <fieldset class="field__sub" data-solo-op="alquiler">
+                        <legend class="field__label field__label--sub">El precio es</legend>
+                        <div class="segmented segmented--wrap">
+                                                        <label data-solo-mod="temporario"><input type="radio" name="precio_periodo" value="noche" checked><span>Por noche</span></label>
+                                                        <label data-solo-mod="temporario"><input type="radio" name="precio_periodo" value="semana"><span>Por semana</span></label>
+                                                        <label data-solo-mod="temporario"><input type="radio" name="precio_periodo" value="quincena"><span>Por quincena</span></label>
+                                                        <label><input type="radio" name="precio_periodo" value="mes"><span>Por mes</span></label>
+                                                    </div>
+                    </fieldset>
+                    <label class="check-inline"><input type="checkbox" name="precio_a_consultar" value="1"> Prefiero no publicar el precio (“Consultar precio”)</label>
+                </div>
+                <div class="field" data-sin-temporario>
+                    <label class="field__label" for="f-expensas">Expensas mensuales <span class="field__optional">(opcional)</span></label>
+                    <div class="input-group">
+                        <fieldset class="segmented" aria-label="Moneda de las expensas">
+                            <label><input type="radio" name="expensas_moneda" value="ARS" checked><span>$</span></label>
+                            <label><input type="radio" name="expensas_moneda" value="USD"><span>USD</span></label>
+                        </fieldset>
+                        <input class="field__control" id="f-expensas" name="expensas" type="text" inputmode="numeric" value="">
+                    </div>
+                </div>
+                <div class="field">
+                    <label class="field__label" for="f-ubicacion">Ubicación dentro del barrio <span class="field__optional">(opcional)</span></label>
+                    <input class="field__control" id="f-ubicacion" name="ubicacion_referencia" type="text" maxlength="120" value="Etapa 2 · frente a espacio verde" aria-describedby="f-ubicacion-help">
+                    <p class="field__help" id="f-ubicacion-help">Etapa, manzana o referencia. No hace falta el número de lote exacto.</p>
+                </div>
+            </section>
+
+            <!-- Superficies (y ambientes, si no es lote) -->
+            <section id="s-superficies" class="form-card" aria-labelledby="h-sup">
+                <h2 id="h-sup" class="form-card__title"><span class="form-card__num" aria-hidden="true"></span> <span>Superficies<span data-sin-lote> y ambientes</span></span></h2>
+                <div class="field-grid field-grid--3">
+                    <div class="field">
+                        <label class="field__label" for="f-sup_lote_m2">Lote</label>
+                        <div class="input-suffix"><input class="field__control" id="f-sup_lote_m2" name="sup_lote_m2" type="text" inputmode="decimal" value="1200"><span>m²</span></div>
+                    </div>
+                                        <div class="field" data-solo-lote>
+                        <label class="field__label" for="f-frente_m">Frente</label>
+                        <div class="input-suffix"><input class="field__control" id="f-frente_m" name="frente_m" type="text" inputmode="decimal" value=""><span>m</span></div>
+                    </div>
+                                        <div class="field" data-solo-lote>
+                        <label class="field__label" for="f-fondo_m">Fondo</label>
+                        <div class="input-suffix"><input class="field__control" id="f-fondo_m" name="fondo_m" type="text" inputmode="decimal" value=""><span>m</span></div>
+                    </div>
+                                                            <div class="field" data-sin-lote>
+                        <label class="field__label" for="f-sup_cubierta_m2">Cubierta</label>
+                        <div class="input-suffix"><input class="field__control" id="f-sup_cubierta_m2" name="sup_cubierta_m2" type="text" inputmode="decimal" value="210"><span>m²</span></div>
+                    </div>
+                                        <div class="field" data-sin-lote>
+                        <label class="field__label" for="f-sup_semicubierta_m2">Semicubierta</label>
+                        <div class="input-suffix"><input class="field__control" id="f-sup_semicubierta_m2" name="sup_semicubierta_m2" type="text" inputmode="decimal" value="45"><span>m²</span></div>
+                    </div>
+                                    </div>
+                <div class="field-grid field-grid--4" data-sin-lote>
+                                        <div class="field">
+                        <label class="field__label" for="f-ambientes">Ambientes</label>
+                        <input class="field__control field__control--num" id="f-ambientes" name="ambientes" type="number" min="0" max="50" inputmode="numeric" value="5">
+                    </div>
+                                        <div class="field">
+                        <label class="field__label" for="f-dormitorios">Dormitorios</label>
+                        <input class="field__control field__control--num" id="f-dormitorios" name="dormitorios" type="number" min="0" max="50" inputmode="numeric" value="3">
+                    </div>
+                                        <div class="field">
+                        <label class="field__label" for="f-banos">Baños</label>
+                        <input class="field__control field__control--num" id="f-banos" name="banos" type="number" min="0" max="50" inputmode="numeric" value="3">
+                    </div>
+                                        <div class="field">
+                        <label class="field__label" for="f-cocheras">Cocheras</label>
+                        <input class="field__control field__control--num" id="f-cocheras" name="cocheras" type="number" min="0" max="50" inputmode="numeric" value="2">
+                    </div>
+                                    </div>
+                <div class="field-grid">
+                    <div class="field" data-sin-lote data-solo-op="venta">
+                        <label class="field__label" for="f-antig">Antigüedad</label>
+                        <div class="input-suffix"><input class="field__control" id="f-antig" name="antiguedad_anios" type="number" min="0" max="100" inputmode="numeric" value="4"><span>años</span></div>
+                        <label class="check-inline"><input type="checkbox" name="a_estrenar" value="1"> A estrenar</label>
+                    </div>
+                    <div class="field">
+                        <label class="field__label" for="f-orient">Orientación</label>
+                        <select class="field__control" id="f-orient" name="orientacion">
+                                                        <option value="">Sin especificar</option>
+                                                        <option value="norte" selected>Norte</option>
+                                                        <option value="sur">Sur</option>
+                                                        <option value="este">Este</option>
+                                                        <option value="oeste">Oeste</option>
+                                                        <option value="noreste">Noreste</option>
+                                                        <option value="noroeste">Noroeste</option>
+                                                        <option value="sudeste">Sudeste</option>
+                                                        <option value="sudoeste">Sudoeste</option>
+                                                    </select>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Alquiler (solo si la operación es alquiler) -->
+            <section id="s-alquiler" class="form-card" aria-labelledby="h-alq" data-solo-op="alquiler">
+                <h2 id="h-alq" class="form-card__title"><span class="form-card__num" aria-hidden="true"></span> Datos del alquiler</h2>
+                <div class="field-grid">
+                    <div class="field" data-solo-mod="temporario">
+                        <label class="field__label" for="f-personas">Capacidad</label>
+                        <div class="input-suffix"><input class="field__control" id="f-personas" name="capacidad_personas" type="number" min="1" max="30" inputmode="numeric" value="6"><span>personas</span></div>
+                    </div>
+                    <div class="field" data-solo-mod="temporario">
+                        <label class="field__label" for="f-minimo">Estadía mínima <span class="field__optional">(opcional)</span></label>
+                        <div class="input-suffix"><input class="field__control" id="f-minimo" name="estadia_minima_noches" type="number" min="1" max="60" inputmode="numeric" value="3"><span>noches</span></div>
+                    </div>
+                </div>
+                <div class="field">
+                    <label class="field__label" for="f-dispo">Disponibilidad <span class="field__optional">(opcional)</span></label>
+                    <input class="field__control" id="f-dispo" name="disponibilidad" type="text" maxlength="160" value="Diciembre a marzo y fines de semana largos" aria-describedby="f-dispo-help">
+                    <p class="field__help" id="f-dispo-help">Ej.: “Diciembre a marzo”, “Fines de semana largos” o “Desde el 1 de marzo”.</p>
+                </div>
+            </section>
+
+            <!-- Características -->
+            <section id="s-caracteristicas" class="form-card" aria-labelledby="h-car">
+                <h2 id="h-car" class="form-card__title"><span class="form-card__num" aria-hidden="true"></span> Características y servicios</h2>
+                <fieldset>
+                    <legend class="visually-hidden">Marcá las que tenga la propiedad</legend>
+                    <div class="check-grid">
+                                                <label class="check-tile">
+                            <input type="checkbox" name="amenities[]" value="vista_lago" checked>
+                            <span><svg class="icon check-tile__mark" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#check"></use></svg>Vista al lago</span>
+                        </label>
+                                                <label class="check-tile" data-sin-lote>
+                            <input type="checkbox" name="amenities[]" value="pileta" checked>
+                            <span><svg class="icon check-tile__mark" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#check"></use></svg>Pileta</span>
+                        </label>
+                                                <label class="check-tile" data-sin-lote>
+                            <input type="checkbox" name="amenities[]" value="quincho">
+                            <span><svg class="icon check-tile__mark" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#check"></use></svg>Quincho</span>
+                        </label>
+                                                <label class="check-tile" data-sin-lote>
+                            <input type="checkbox" name="amenities[]" value="parrilla" checked>
+                            <span><svg class="icon check-tile__mark" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#check"></use></svg>Parrilla</span>
+                        </label>
+                                                <label class="check-tile" data-sin-lote>
+                            <input type="checkbox" name="amenities[]" value="calefaccion_central">
+                            <span><svg class="icon check-tile__mark" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#check"></use></svg>Calefacción central</span>
+                        </label>
+                                                <label class="check-tile" data-sin-lote>
+                            <input type="checkbox" name="amenities[]" value="aire_acondicionado">
+                            <span><svg class="icon check-tile__mark" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#check"></use></svg>Aire acondicionado</span>
+                        </label>
+                                                <label class="check-tile" data-sin-lote>
+                            <input type="checkbox" name="amenities[]" value="hogar_salamandra">
+                            <span><svg class="icon check-tile__mark" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#check"></use></svg>Hogar / salamandra</span>
+                        </label>
+                                                <label class="check-tile" data-sin-lote>
+                            <input type="checkbox" name="amenities[]" value="jardin" checked>
+                            <span><svg class="icon check-tile__mark" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#check"></use></svg>Jardín</span>
+                        </label>
+                                                <label class="check-tile" data-sin-lote>
+                            <input type="checkbox" name="amenities[]" value="galeria">
+                            <span><svg class="icon check-tile__mark" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#check"></use></svg>Galería</span>
+                        </label>
+                                                <label class="check-tile" data-sin-lote>
+                            <input type="checkbox" name="amenities[]" value="lavadero">
+                            <span><svg class="icon check-tile__mark" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#check"></use></svg>Lavadero</span>
+                        </label>
+                                                <label class="check-tile" data-sin-lote>
+                            <input type="checkbox" name="amenities[]" value="dependencia_servicio">
+                            <span><svg class="icon check-tile__mark" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#check"></use></svg>Dependencia de servicio</span>
+                        </label>
+                                                <label class="check-tile">
+                            <input type="checkbox" name="amenities[]" value="internet_fibra">
+                            <span><svg class="icon check-tile__mark" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#check"></use></svg>Internet por fibra</span>
+                        </label>
+                                                <label class="check-tile" data-solo-lote>
+                            <input type="checkbox" name="amenities[]" value="luz">
+                            <span><svg class="icon check-tile__mark" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#check"></use></svg>Luz</span>
+                        </label>
+                                                <label class="check-tile" data-solo-lote>
+                            <input type="checkbox" name="amenities[]" value="agua">
+                            <span><svg class="icon check-tile__mark" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#check"></use></svg>Agua</span>
+                        </label>
+                                                <label class="check-tile" data-solo-lote>
+                            <input type="checkbox" name="amenities[]" value="gas_natural">
+                            <span><svg class="icon check-tile__mark" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#check"></use></svg>Gas natural</span>
+                        </label>
+                                                <label class="check-tile" data-solo-lote>
+                            <input type="checkbox" name="amenities[]" value="cloacas">
+                            <span><svg class="icon check-tile__mark" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#check"></use></svg>Cloacas</span>
+                        </label>
+                                                <label class="check-tile" data-solo-lote>
+                            <input type="checkbox" name="amenities[]" value="esquina">
+                            <span><svg class="icon check-tile__mark" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#check"></use></svg>Lote en esquina</span>
+                        </label>
+                                                <label class="check-tile" data-solo-op="alquiler">
+                            <input type="checkbox" name="amenities[]" value="amoblado" checked>
+                            <span><svg class="icon check-tile__mark" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#check"></use></svg>Amoblado</span>
+                        </label>
+                                                <label class="check-tile" data-solo-op="alquiler">
+                            <input type="checkbox" name="amenities[]" value="ropa_blanca" checked>
+                            <span><svg class="icon check-tile__mark" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#check"></use></svg>Ropa de cama y toallas</span>
+                        </label>
+                                                <label class="check-tile" data-solo-op="alquiler">
+                            <input type="checkbox" name="amenities[]" value="acepta_mascotas">
+                            <span><svg class="icon check-tile__mark" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#check"></use></svg>Acepta mascotas</span>
+                        </label>
+                                                <label class="check-tile" data-solo-op="venta">
+                            <input type="checkbox" name="amenities[]" value="apto_credito">
+                            <span><svg class="icon check-tile__mark" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#check"></use></svg>Apto crédito</span>
+                        </label>
+                                                <label class="check-tile" data-solo-op="venta">
+                            <input type="checkbox" name="amenities[]" value="escritura">
+                            <span><svg class="icon check-tile__mark" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#check"></use></svg>Escritura</span>
+                        </label>
+                                            </div>
+                </fieldset>
+            </section>
+
+            <!-- Descripción -->
+            <section id="s-descripcion" class="form-card" aria-labelledby="h-desc">
+                <h2 id="h-desc" class="form-card__title"><span class="form-card__num" aria-hidden="true"></span> Descripción</h2>
+                <div class="field">
+                    <label class="field__label" for="f-desc">Contá cómo es</label>
+                    <textarea class="field__control field__control--area" id="f-desc" name="descripcion" rows="7" maxlength="3000" aria-describedby="f-desc-help">Casa equipada para 6 personas, a metros del muelle…</textarea>
+                    <p class="field__help" id="f-desc-help">Ambientes, terminaciones, estado, lo que la hace especial. Sin teléfonos ni links (van en Contacto). <span class="field__count">51/3000</span></p>
+                </div>
+                <div class="field">
+                    <label class="field__label" for="f-video">Video de YouTube <span class="field__optional">(opcional)</span></label>
+                    <input class="field__control" id="f-video" name="video_url" type="url" inputmode="url" placeholder="https://youtu.be/…" value="">
+                </div>
+            </section>
+
+            <!-- Fotos -->
+            <section id="s-fotos" class="form-card" aria-labelledby="h-fotos">
+                <h2 id="h-fotos" class="form-card__title"><span class="form-card__num" aria-hidden="true"></span> Fotos <span class="form-card__meta">4 de 15 + plano</span></h2>
+
+                <div class="dropzone">
+                    <svg class="icon icon--xl" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#camera"></use></svg>                    <p class="dropzone__title">Agregá fotos desde el celular o arrastralas acá</p>
+                    <p class="dropzone__help">JPG, PNG o WEBP · hasta 8 MB cada una · mínimo 1 para enviar a revisión</p>
+                    <div class="dropzone__actions">
+                        <label class="btn btn--primary">
+                            <svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#camera"></use></svg> Sacar foto
+                            <input class="visually-hidden" type="file" name="fotos[]" accept="image/*" capture="environment">
+                        </label>
+                        <label class="btn btn--outline">
+                            Elegir de la galería
+                            <input class="visually-hidden" type="file" name="fotos[]" accept="image/jpeg,image/png,image/webp" multiple>
+                        </label>
+                    </div>
+                </div>
+
+                <p class="field__help">Arrastrá para ordenar. <strong>La primera es la portada.</strong> Quitamos automáticamente la ubicación GPS de las fotos.</p>
+
+                <ul class="photo-grid" aria-label="Fotos cargadas">
+                                        <li class="photo">
+                        <div class="photo__img card__placeholder card__placeholder--lago" role="img" aria-label="Foto 1 (ejemplo)">
+                            <svg class="icon icon--lg" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#home"></use></svg>                        </div>
+                        <span class="photo__badge">Portada</span>                                                <span class="photo__handle" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#grip"></use></svg></span>
+                        <div class="photo__actions">
+                            <button type="button" class="photo__btn" aria-label="Marcar como plano"><svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#area"></use></svg></button>
+                            <button type="button" class="photo__btn photo__btn--danger" aria-label="Quitar foto 1"><svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#trash"></use></svg></button>
+                        </div>
+                    </li>
+                                        <li class="photo">
+                        <div class="photo__img card__placeholder card__placeholder--cerro" role="img" aria-label="Foto 2 (ejemplo)">
+                            <svg class="icon icon--lg" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#home"></use></svg>                        </div>
+                                                                        <span class="photo__handle" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#grip"></use></svg></span>
+                        <div class="photo__actions">
+                            <button type="button" class="photo__btn" aria-label="Marcar como plano"><svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#area"></use></svg></button>
+                            <button type="button" class="photo__btn photo__btn--danger" aria-label="Quitar foto 2"><svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#trash"></use></svg></button>
+                        </div>
+                    </li>
+                                        <li class="photo">
+                        <div class="photo__img card__placeholder card__placeholder--lote" role="img" aria-label="Foto 3 (ejemplo)">
+                            <svg class="icon icon--lg" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#home"></use></svg>                        </div>
+                                                                        <span class="photo__handle" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#grip"></use></svg></span>
+                        <div class="photo__actions">
+                            <button type="button" class="photo__btn" aria-label="Marcar como plano"><svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#area"></use></svg></button>
+                            <button type="button" class="photo__btn photo__btn--danger" aria-label="Quitar foto 3"><svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#trash"></use></svg></button>
+                        </div>
+                    </li>
+                                        <li class="photo">
+                        <div class="photo__img card__placeholder card__placeholder--lago" role="img" aria-label="Foto 4 (ejemplo)">
+                            <svg class="icon icon--lg" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#home"></use></svg>                        </div>
+                                                                        <span class="photo__handle" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#grip"></use></svg></span>
+                        <div class="photo__actions">
+                            <button type="button" class="photo__btn" aria-label="Marcar como plano"><svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#area"></use></svg></button>
+                            <button type="button" class="photo__btn photo__btn--danger" aria-label="Quitar foto 4"><svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#trash"></use></svg></button>
+                        </div>
+                    </li>
+                                        <li class="photo photo--plano">
+                        <div class="photo__img card__placeholder card__placeholder--lote" role="img" aria-label="Plano (ejemplo)">
+                            <svg class="icon icon--lg" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#area"></use></svg>                        </div>
+                                                <span class="photo__badge photo__badge--plano">Plano</span>                        <span class="photo__handle" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#grip"></use></svg></span>
+                        <div class="photo__actions">
+                            <button type="button" class="photo__btn" aria-label="Desmarcar como plano"><svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#area"></use></svg></button>
+                            <button type="button" class="photo__btn photo__btn--danger" aria-label="Quitar foto 5"><svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#trash"></use></svg></button>
+                        </div>
+                    </li>
+                                        <li class="photo photo--uploading" aria-live="polite">
+                        <div class="photo__img photo__img--loading"><svg class="icon icon--lg" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#camera"></use></svg></div>
+                        <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="62" aria-label="Subiendo foto">
+                            <span class="progress__bar progress__bar--60"></span>
+                        </div>
+                        <span class="photo__status">Subiendo… 62%</span>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- Contacto -->
+            <section id="s-contacto" class="form-card" aria-labelledby="h-contacto">
+                <h2 id="h-contacto" class="form-card__title"><span class="form-card__num" aria-hidden="true"></span> Contacto</h2>
+                <div class="field-grid">
+                    <div class="field">
+                        <label class="field__label" for="f-wa">WhatsApp para consultas</label>
+                        <input class="field__control" id="f-wa" name="whatsapp_contacto" type="tel" inputmode="tel" autocomplete="tel" value="351 000-0000" aria-describedby="f-wa-help">
+                        <p class="field__help" id="f-wa-help">Por defecto, el de tu perfil. Con código de área, sin 0 ni 15.</p>
+                    </div>
+                    <div class="field">
+                        <label class="field__label" for="f-mail">Email <span class="field__optional">(opcional)</span></label>
+                        <input class="field__control" id="f-mail" name="email_contacto" type="email" inputmode="email" autocomplete="email" value="">
+                    </div>
+                </div>
+            </section>
+
+            <p class="review-note"><svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#shield"></use></svg>                <span>Al enviar, la administración revisa la publicación y te avisamos por email cuando esté aprobada. Si después la editás, la versión publicada se mantiene hasta que se aprueben los cambios.</span>
+            </p>
+
+            <!-- Acciones: barra fija abajo -->
+            <div class="form-actions">
+                <button class="btn btn--outline" type="button" name="accion" value="borrador">Guardar borrador</button>
+                <button class="btn btn--primary" type="button" name="accion" value="revision">Enviar a revisión</button>
+            </div>
+        </form>
+    </div>
+</div>
+    </main>
+</body>
+</html>

@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="es-AR" data-preview-root="../../" data-preview-page="ficha">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Lote con vista abierta al lago (ejemplo) · Propiedades Puerto del Águila</title>
+    <meta name="description" content="Vista de ejemplo de la ficha de una propiedad.">
+        <meta name="theme-color" content="#0F7DC1">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_AR">
+    <meta property="og:site_name" content="Propiedades Puerto del Águila">
+    <meta property="og:title" content="Lote con vista abierta al lago (ejemplo)">
+    <meta property="og:description" content="Vista de ejemplo de la ficha de una propiedad.">
+    <meta property="og:image" content="../../assets/brand/images/barrio-aereo-og.jpg">
+        <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="../../favicon.ico" sizes="48x48">
+    <link rel="icon" href="../../assets/brand/logos/favicon-32.png?v=1796738147" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="../../assets/brand/logos/apple-touch-icon.png?v=1796738147">
+
+        <link rel="preload" href="../../assets/fonts/outfit-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../../assets/css/tokens.css?v=1796738147">
+    <link rel="stylesheet" href="../../assets/css/app.css?v=1796738848">
+
+    <script src="../../assets/js/app.js?v=1796738147" defer></script>
+    <script src="../../assets/vendor/alpinejs-csp-3.14.9.min.js?v=1796738147" defer></script>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="stylesheet" href="../../assets/demo/demo.css">
+    <script src="../../assets/demo/catalog.js" defer></script>
+    <script src="../../assets/demo/demo.js" defer></script>
+</head>
+<body class="has-contact-bar">
+    <div class="preview-bar" role="note"><div class="container preview-bar__inner"><span><strong>Vista previa de desarrollo</strong> · no es el sitio oficial · lo que cargues queda solo en este navegador</span><nav class="preview-bar__links" aria-label="Vista previa"><a href="../../cargar/venta/">Cargar propiedad</a><a href="../../admin/">Panel admin</a></nav></div></div>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header" x-data="nav" @keydown.escape.window="close">
+    <div class="container site-header__inner">
+        <a class="brand" href="../../" aria-label="Propiedades Puerto del Águila — inicio">
+            <picture>
+                <source type="image/webp" srcset="../../assets/brand/logos/pda-logo-color-96.webp?v=1796738147 1x, ../../assets/brand/logos/pda-logo-color-192.webp?v=1796738147 2x">
+                <img class="brand__logo" src="../../assets/brand/logos/pda-logo-color-96.png?v=1796738147" width="102" height="96" alt="Puerto del Águila — Club + Country Náutico">
+            </picture>
+            <span class="brand__divider" aria-hidden="true"></span>
+            <span class="brand__product">Propiedades</span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-controls="menu-principal" aria-expanded="false" :aria-expanded="expanded" @click="toggle">
+            <svg class="icon nav-toggle__open" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#menu"></use></svg>            <svg class="icon nav-toggle__close" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#close"></use></svg>            <span class="visually-hidden">Menú</span>
+        </button>
+
+        <nav id="menu-principal" class="site-nav" :class="navClass" aria-label="Principal">
+            <ul class="site-nav__list">
+                <li><a href="../../">Comprar</a></li>
+                <li><a href="../../lotes/">Lotes</a></li>
+                <li><a href="../../alquileres/">Alquilar</a></li>
+                <li><a href="https://puertodelaguila.com.ar/" rel="noopener">El barrio</a></li>
+            </ul>
+            <a class="btn btn--outline btn--sm site-nav__cta" href="../../cargar/venta/" rel="nofollow">Publicá tu propiedad</a>
+        </nav>
+    </div>
+</header>
+    <main id="contenido" tabindex="-1">
+        <article class="property" aria-labelledby="prop-title">
+
+        <div class="container">
+        <p class="notice notice--demo property__demo" role="note">
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#info"></use></svg>            <span>Vista de ejemplo con <strong>datos y fotos ficticios</strong> (solo local con <code>demo_ui</code>).
+                Ver caso:
+                                <a href="../../ficha/venta/">venta</a>
+                                <a href="../../ficha/lote/">lote</a>
+                                <a href="../../ficha/temporario/">temporario</a>
+                                <a href="../../ficha/anual/">anual</a>
+                            </span>
+        </p>
+    </div>
+    
+    <nav class="container breadcrumb" aria-label="Ruta de navegación">
+        <ol>
+            <li><a href="../../">Propiedades</a></li>
+            <li><a href="../../lotes/">Lotes en venta</a></li>
+            <li aria-current="page">Lote con vista abierta al lago</li>
+        </ol>
+    </nav>
+
+    <!-- Galería: carrusel con swipe en mobile, mosaico en escritorio -->
+    <section class="gallery container" aria-label="Fotos de la propiedad">
+        <ul class="gallery__track">
+                        <li class="gallery__item gallery__item--main">
+                <div class="card__placeholder card__placeholder--lote" role="img" aria-label="Foto 1 de 6 (ejemplo)">
+                    <svg class="icon icon--xl" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#home"></use></svg>                    <span class="card__placeholder-label">Foto de ejemplo 1</span>                </div>
+            </li>
+                        <li class="gallery__item">
+                <div class="card__placeholder card__placeholder--lago" role="img" aria-label="Foto 2 de 6 (ejemplo)">
+                    <svg class="icon icon--xl" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#camera"></use></svg>                    <span class="card__placeholder-label">Foto de ejemplo 2</span>                </div>
+            </li>
+                        <li class="gallery__item">
+                <div class="card__placeholder card__placeholder--cerro" role="img" aria-label="Foto 3 de 6 (ejemplo)">
+                    <svg class="icon icon--xl" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#camera"></use></svg>                    <span class="card__placeholder-label">Foto de ejemplo 3</span>                </div>
+            </li>
+                        <li class="gallery__item">
+                <div class="card__placeholder card__placeholder--lote" role="img" aria-label="Foto 4 de 6 (ejemplo)">
+                    <svg class="icon icon--xl" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#camera"></use></svg>                    <span class="card__placeholder-label">Foto de ejemplo 4</span>                </div>
+            </li>
+                        <li class="gallery__item">
+                <div class="card__placeholder card__placeholder--lago" role="img" aria-label="Foto 5 de 6 (ejemplo)">
+                    <svg class="icon icon--xl" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#camera"></use></svg>                    <span class="card__placeholder-label">Foto de ejemplo 5</span>                </div>
+            </li>
+                    </ul>
+        <span class="gallery__count"><svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#camera"></use></svg> 6 fotos</span>
+        <button class="btn btn--light btn--sm gallery__all" type="button"><svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#camera"></use></svg> Ver las 6 fotos</button>
+    </section>
+
+    <div class="container property__layout">
+        <div class="property__main">
+            <header class="property__header">
+                <p class="eyebrow">Lote en venta · Puerto del Águila</p>
+                <h1 id="prop-title" class="property__title">Lote con vista abierta al lago</h1>
+                                <p class="property__location"><svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#pin"></use></svg> Etapa 3 · segunda línea al lago</p>
+                                            </header>
+
+            <div class="property__price-mobile">
+                <p class="property__price">USD 72.000</p>
+                <p class="property__expensas">Expensas $ 95.000 / mes</p>            </div>
+
+            <ul class="facts" aria-label="Datos principales">
+                                <li class="facts__item"><svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#lot"></use></svg><span><strong>1.400 m²</strong> de terreno</span></li>
+                                <li class="facts__item"><svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#ruler"></use></svg><span><strong>28 × 50 m</strong> frente × fondo</span></li>
+                            </ul>
+
+            <section class="property__section" aria-labelledby="desc-title">
+                <h2 id="desc-title" class="property__h2">Descripción</h2>
+                <div class="property__desc">Lote de 1.400 m² (28 × 50 m) con vista abierta al lago y orientación noroeste.<br />
+<br />
+Terreno con pendiente suave, ideal para una casa en dos niveles. Luz y agua en el frente. Escritura lista.<br />
+<br />
+(Texto de ejemplo para revisión de diseño.)</div>
+            </section>
+
+            <section class="property__section" aria-labelledby="ficha-title">
+                <h2 id="ficha-title" class="property__h2">Ficha técnica</h2>
+                <dl class="spec">
+                                        <div class="spec__row"><dt>Tipo</dt><dd>Lote</dd></div>
+                                        <div class="spec__row"><dt>Operación</dt><dd>Venta</dd></div>
+                                        <div class="spec__row"><dt>Superficie</dt><dd>1.400 m²</dd></div>
+                                        <div class="spec__row"><dt>Medidas (frente × fondo)</dt><dd>28 × 50 m</dd></div>
+                                        <div class="spec__row"><dt>Orientación</dt><dd>Noroeste</dd></div>
+                                        <div class="spec__row"><dt>Expensas</dt><dd>$ 95.000 / mes</dd></div>
+                                        <div class="spec__row"><dt>Ubicación en el barrio</dt><dd>Etapa 3 · segunda línea al lago</dd></div>
+                                    </dl>
+            </section>
+
+                        <section class="property__section" aria-labelledby="amen-title">
+                <h2 id="amen-title" class="property__h2">Servicios del lote</h2>
+                <ul class="amenities">
+                                        <li><svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#check"></use></svg> Vista al lago</li>
+                                        <li><svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#check"></use></svg> Luz</li>
+                                        <li><svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#check"></use></svg> Agua</li>
+                                        <li><svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#check"></use></svg> Internet por fibra</li>
+                                        <li><svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#check"></use></svg> Escritura</li>
+                                    </ul>
+            </section>
+            
+            <section class="property__section" aria-labelledby="plano-title">
+                <h2 id="plano-title" class="property__h2">Plano del lote y video</h2>
+                <div class="media-pair">
+                    <div class="media-pair__item media-pair__item--plano"><svg class="icon icon--xl" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#area"></use></svg><span>Plano (ejemplo)</span></div>
+                    <div class="media-pair__item media-pair__item--video"><svg class="icon icon--xl" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#play"></use></svg><span>Video de YouTube (ejemplo)</span></div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Tarjeta de contacto: lateral sticky en escritorio -->
+        <aside class="property__aside" aria-label="Precio y contacto">
+            <div class="contact-card">
+                <p class="contact-card__label">Precio de venta</p>
+                <p class="property__price">USD 72.000</p>
+                <p class="property__expensas">Expensas $ 95.000 / mes</p>
+                <a class="btn btn--whatsapp btn--block" href="#" rel="noopener" aria-disabled="true">
+                    <svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#whatsapp"></use></svg> Consultar por WhatsApp
+                </a>
+                <button class="btn btn--outline btn--block" type="button"><svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#share"></use></svg> Compartir</button>
+
+                <div class="advertiser">
+                    <span class="advertiser__avatar" aria-hidden="true">P</span>
+                    <div>
+                        <p class="advertiser__type">Dueño directo</p>
+                        <p class="advertiser__name">Propietario de ejemplo</p>
+                                            </div>
+                </div>
+
+                <p class="verified"><svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#shield"></use></svg> Publicación revisada por la administración de Puerto del Águila</p>
+                <p class="contact-card__date">Publicada el 12/11/2026</p>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Barra de contacto fija (solo mobile) -->
+    <div class="contact-bar">
+        <div class="contact-bar__price">
+            <span class="contact-bar__amount">USD 72.000</span>
+            <span class="contact-bar__exp">+ exp. $ 95.000 / mes</span>        </div>
+        <a class="btn btn--whatsapp" href="#" rel="noopener" aria-disabled="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#whatsapp"></use></svg> WhatsApp</a>
+    </div>
+</article>
+    </main>
+    <footer class="site-footer">
+    <div class="container site-footer__grid">
+        <div class="site-footer__brand">
+            <picture>
+                <source type="image/webp" srcset="../../assets/brand/logos/pda-logo-blanco-96.webp?v=1796738147 1x, ../../assets/brand/logos/pda-logo-blanco-192.webp?v=1796738147 2x">
+                <img src="../../assets/brand/logos/pda-logo-blanco-96.png?v=1796738147" width="102" height="96" alt="Puerto del Águila — Club + Country Náutico" loading="lazy">
+            </picture>
+            <p class="site-footer__tagline">Portal oficial de propiedades en venta y alquiler dentro del barrio.</p>
+        </div>
+
+        <div>
+            <h2 class="site-footer__title">Ubicación</h2>
+            <address class="site-footer__address">
+                Ruta Prov. S271 km 59 – Pje. Los Espinillos<br>
+                Lago Los Molinos · Córdoba, Argentina
+            </address>
+        </div>
+
+        <div>
+            <h2 class="site-footer__title">Explorá</h2>
+            <ul class="site-footer__links">
+                <li><a href="../../">Propiedades en venta</a></li>
+                <li><a href="../../lotes/">Lotes en venta</a></li>
+                <li><a href="../../alquileres/?modalidad=temporario">Alquileres temporarios</a></li>
+                <li><a href="../../alquileres/?modalidad=anual">Alquileres anuales</a></li>
+                <li><a href="../../cargar/venta/" rel="nofollow">Publicá tu propiedad</a></li>
+                <li><a href="https://puertodelaguila.com.ar/" rel="noopener">Sitio institucional</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h2 class="site-footer__title">Seguinos</h2>
+            <ul class="site-footer__social">
+                <li><a href="https://www.instagram.com/puertodelaguila/" rel="noopener" aria-label="Instagram de Puerto del Águila"><svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#instagram"></use></svg></a></li>
+                <li><a href="https://www.facebook.com/PuertoDelAguilaCba" rel="noopener" aria-label="Facebook de Puerto del Águila"><svg class="icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons.svg?v=1796738848#facebook"></use></svg></a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="site-footer__bottom">
+        <div class="container site-footer__bottom-inner">
+            <p>© 2026 Puerto del Águila Country Náutico S.A.</p>
+            <p class="site-footer__legal">
+                <a href="../../admin/#terminos">Términos</a>
+                <a href="../../admin/#privacidad">Privacidad</a>
+            </p>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

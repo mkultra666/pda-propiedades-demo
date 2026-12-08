@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="es-AR" data-preview-root="../" data-preview-page="admin">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Panel de administración (demo) · Propiedades Puerto del Águila</title>
+    <meta name="description" content="Propiedades en venta y alquiler dentro de Puerto del Águila Country Náutico, Lago Los Molinos, Córdoba.">
+            <meta name="theme-color" content="#0F7DC1">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_AR">
+    <meta property="og:site_name" content="Propiedades Puerto del Águila">
+    <meta property="og:title" content="Panel de administración (demo)">
+    <meta property="og:description" content="Propiedades en venta y alquiler dentro de Puerto del Águila Country Náutico, Lago Los Molinos, Córdoba.">
+    <meta property="og:image" content="../assets/brand/images/barrio-aereo-og.jpg">
+        <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="../favicon.ico" sizes="48x48">
+    <link rel="icon" href="../assets/brand/logos/favicon-32.png?v=1796738147" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="../assets/brand/logos/apple-touch-icon.png?v=1796738147">
+
+        <link rel="preload" href="../assets/fonts/outfit-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../assets/css/tokens.css?v=1796738147">
+    <link rel="stylesheet" href="../assets/css/app.css?v=1796738848">
+
+    <script src="../assets/js/app.js?v=1796738147" defer></script>
+    <script src="../assets/vendor/alpinejs-csp-3.14.9.min.js?v=1796738147" defer></script>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="stylesheet" href="../assets/demo/demo.css">
+    <script src="../assets/demo/catalog.js" defer></script>
+    <script src="../assets/demo/demo.js" defer></script>
+</head>
+<body class="">
+    <div class="preview-bar" role="note"><div class="container preview-bar__inner"><span><strong>Vista previa de desarrollo</strong> · no es el sitio oficial · lo que cargues queda solo en este navegador</span><nav class="preview-bar__links" aria-label="Vista previa"><a href="../cargar/venta/">Cargar propiedad</a><a href="../admin/">Panel admin</a></nav></div></div>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header" x-data="nav" @keydown.escape.window="close">
+    <div class="container site-header__inner">
+        <a class="brand" href="../" aria-label="Propiedades Puerto del Águila — inicio">
+            <picture>
+                <source type="image/webp" srcset="../assets/brand/logos/pda-logo-color-96.webp?v=1796738147 1x, ../assets/brand/logos/pda-logo-color-192.webp?v=1796738147 2x">
+                <img class="brand__logo" src="../assets/brand/logos/pda-logo-color-96.png?v=1796738147" width="102" height="96" alt="Puerto del Águila — Club + Country Náutico">
+            </picture>
+            <span class="brand__divider" aria-hidden="true"></span>
+            <span class="brand__product">Propiedades</span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-controls="menu-principal" aria-expanded="false" :aria-expanded="expanded" @click="toggle">
+            <svg class="icon nav-toggle__open" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg?v=1796738848#menu"></use></svg>            <svg class="icon nav-toggle__close" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg?v=1796738848#close"></use></svg>            <span class="visually-hidden">Menú</span>
+        </button>
+
+        <nav id="menu-principal" class="site-nav" :class="navClass" aria-label="Principal">
+            <ul class="site-nav__list">
+                <li><a href="../">Comprar</a></li>
+                <li><a href="../lotes/">Lotes</a></li>
+                <li><a href="../alquileres/">Alquilar</a></li>
+                <li><a href="https://puertodelaguila.com.ar/" rel="noopener">El barrio</a></li>
+            </ul>
+            <a class="btn btn--outline btn--sm site-nav__cta" href="../cargar/venta/" rel="nofollow">Publicá tu propiedad</a>
+        </nav>
+    </div>
+</header>
+    <main id="contenido" tabindex="-1"><div id="demo-root" class="container demo-admin"></div></main>
+    <footer class="site-footer">
+    <div class="container site-footer__grid">
+        <div class="site-footer__brand">
+            <picture>
+                <source type="image/webp" srcset="../assets/brand/logos/pda-logo-blanco-96.webp?v=1796738147 1x, ../assets/brand/logos/pda-logo-blanco-192.webp?v=1796738147 2x">
+                <img src="../assets/brand/logos/pda-logo-blanco-96.png?v=1796738147" width="102" height="96" alt="Puerto del Águila — Club + Country Náutico" loading="lazy">
+            </picture>
+            <p class="site-footer__tagline">Portal oficial de propiedades en venta y alquiler dentro del barrio.</p>
+        </div>
+
+        <div>
+            <h2 class="site-footer__title">Ubicación</h2>
+            <address class="site-footer__address">
+                Ruta Prov. S271 km 59 – Pje. Los Espinillos<br>
+                Lago Los Molinos · Córdoba, Argentina
+            </address>
+        </div>
+
+        <div>
+            <h2 class="site-footer__title">Explorá</h2>
+            <ul class="site-footer__links">
+                <li><a href="../">Propiedades en venta</a></li>
+                <li><a href="../lotes/">Lotes en venta</a></li>
+                <li><a href="../alquileres/?modalidad=temporario">Alquileres temporarios</a></li>
+                <li><a href="../alquileres/?modalidad=anual">Alquileres anuales</a></li>
+                <li><a href="../cargar/venta/" rel="nofollow">Publicá tu propiedad</a></li>
+                <li><a href="https://puertodelaguila.com.ar/" rel="noopener">Sitio institucional</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h2 class="site-footer__title">Seguinos</h2>
+            <ul class="site-footer__social">
+                <li><a href="https://www.instagram.com/puertodelaguila/" rel="noopener" aria-label="Instagram de Puerto del Águila"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg?v=1796738848#instagram"></use></svg></a></li>
+                <li><a href="https://www.facebook.com/PuertoDelAguilaCba" rel="noopener" aria-label="Facebook de Puerto del Águila"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg?v=1796738848#facebook"></use></svg></a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="site-footer__bottom">
+        <div class="container site-footer__bottom-inner">
+            <p>© 2026 Puerto del Águila Country Náutico S.A.</p>
+            <p class="site-footer__legal">
+                <a href="../admin/#terminos">Términos</a>
+                <a href="../admin/#privacidad">Privacidad</a>
+            </p>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
